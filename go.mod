@@ -3,7 +3,7 @@ module github.com/grpc-transports/websocket
 go 1.27.2
 
 require (
-	github.com/coder/websocket v1.8.16
+	github.com/coder/websocket v1.8.17
 	google.golang.org/grpc v1.86.0
 )
 
